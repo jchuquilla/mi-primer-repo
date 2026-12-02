@@ -12,4 +12,6 @@ class HelloWorldHandler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    HTTPServer(("0.0.0.0", 8000), HelloWorldHandler).serve_forever()
+    server = HTTPServer(("0.0.0.0", 8000), HelloWorldHandler)
+    print("Aplicativo escuchando en el puerto 8000", flush=True)
+    server.serve_forever()
