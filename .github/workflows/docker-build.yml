@@ -12,5 +12,12 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Docker Login
+        run: docker login -u jchuquilla -p ${{ secrets.DOCKERHUB_PAT }}
+
       - name: Build Docker image
         run: docker build --tag jchuquilla/hola-mundo-py:${{ github.run_id }} .
+
+      - name: Push Docker image
+        run: docker push jchuquilla/hola-mundo-py:${{ github.run_id
+
