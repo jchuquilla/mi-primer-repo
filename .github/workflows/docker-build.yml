@@ -19,5 +19,4 @@ jobs:
         run: docker build --tag jchuquilla/hola-mundo-py:${{ github.run_id }} .
 
       - name: Push Docker image
-        run: docker push jchuquilla/hola-mundo-py:${{ github.run_id
-
+        run: docker push jchuquilla/hola-mundo-py:${{ github.run_id }}
