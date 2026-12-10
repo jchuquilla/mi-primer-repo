@@ -17,6 +17,13 @@ spec:
         - name: hola-mundo-py
           image: jchuquilla/hola-mundo-py:47019914141
           imagePullPolicy: IfNotPresent
+          resources:
+            requests:
+              cpu: 500m
+              memory: 1G
+            limits:
+              cpu: 1000m
+              memory: 2G
           ports:
             - containerPort: 8000
               protocol: TCP
