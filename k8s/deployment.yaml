@@ -17,6 +17,9 @@ spec:
         - name: hola-mundo-py
           image: jchuquilla/hola-mundo-py:48470772451
           imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: hola-mundo-py-config
           resources:
             requests:
               cpu: 500m

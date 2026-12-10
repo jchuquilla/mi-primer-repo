@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: hola-mundo-py-config
+  namespace: vm-alumno-13
+data:
+  APP_ENV: "production"
+  APP_PORT: "8000"
+  APP_GREETING: "Hola mundo"
+  
