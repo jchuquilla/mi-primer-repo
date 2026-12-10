@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hola-mundo-py
+  namespace: vm-alumno-13
+spec:
+  type: ClusterIP
+  selector:
+    app: hola-mundo-py
+  ports:
+    - protocol: TCP
+      port: 8000
+      targetPort: 8000
