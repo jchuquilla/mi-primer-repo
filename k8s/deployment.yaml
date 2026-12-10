@@ -27,3 +27,12 @@ spec:
           ports:
             - containerPort: 8000
               protocol: TCP
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8000
+              scheme: HTTP
+            initialDelaySeconds: 5
+            periodSeconds: 10
+            timeoutSeconds: 2
+            failureThreshold: 3

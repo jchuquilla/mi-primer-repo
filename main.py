@@ -1,10 +1,19 @@
 from http.server import BaseHTTPRequestHandler, HTTPServer
+from urllib.parse import urlsplit
 
 
 class HelloWorldHandler(BaseHTTPRequestHandler):
     def do_GET(self):
-        body = "Hola mundo".encode("utf-8")
-        self.send_response(200)
+        path = urlsplit(self.path).path
+        if path == "/healthz":
+            status, response = 200, "OK"
+        elif path == "/hola":
+            status, response = 200, "Hola mundo"
+        else:
+            status, response = 404, "Not Found"
+
+        body = response.encode("utf-8")
+        self.send_response(status)
         self.send_header("Content-Type", "text/plain; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
