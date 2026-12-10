@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hola-mundo-py
+  namespace: vm-alumno-13
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: hola-mundo-py
+  template:
+    metadata:
+      labels:
+        app: hola-mundo-py
+    spec:
+      containers:
+        - name: hola-mundo-py
+          image: jchuquilla/hola-mundo-py:47019914141
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+              protocol: TCP
