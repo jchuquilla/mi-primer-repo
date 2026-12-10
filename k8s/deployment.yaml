@@ -4,7 +4,7 @@ metadata:
   name: hola-mundo-py
   namespace: vm-alumno-13
 spec:
-  replicas: 1
+  replicas: 5
   selector:
     matchLabels:
       app: hola-mundo-py

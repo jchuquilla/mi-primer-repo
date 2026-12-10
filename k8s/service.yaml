@@ -9,5 +9,5 @@ spec:
     app: hola-mundo-py
   ports:
     - protocol: TCP
-      port: 8000
-      targetPort: 8000
+      port: 8000 //puerto al que escucha el servicio
+      targetPort: 8000 //puerto del contenedor al que se redirige el tráfico
