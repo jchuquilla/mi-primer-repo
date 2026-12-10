@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: hola-mundo-py
+  namespace: vm-alumno-13
+spec:
+  containers:
+    - name: hola-mundo-py
+      image: jchuquilla/hola-mundo-py:47019914141
+      imagePullPolicy: IfNotPresent
+      ports:
+        - containerPort: 8000
+          protocol: TCP
