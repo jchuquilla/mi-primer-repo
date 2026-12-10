@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: hola-mundo-py
-          image: jchuquilla/hola-mundo-py:47019914141
+          image: jchuquilla/hola-mundo-py:48470772451
           imagePullPolicy: IfNotPresent
           resources:
             requests:
