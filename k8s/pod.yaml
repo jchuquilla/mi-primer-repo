@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Pod
 metadata:
   name: hola-mundo-py
-  namespace: vm-alumno-13
+  namespace: jchuquilla-dev
 spec:
   containers:
     - name: hola-mundo-py
